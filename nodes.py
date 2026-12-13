@@ -74,9 +74,11 @@ def plan_search(state):
     return {"search_plan":plan,"retry_count":0,"run_notes":state.get("run_notes",[])+["Search planned for the last 30 days; Adzuna results are sorted newest first."]}
 
 def fetch_jobs(state):
-    plan=state["search_plan"]; jobs=[]; errors=[]; api_status=None
+    plan=state["search_plan"]; jobs=[]; errors=[]; api_status=None; successful_queries=[]
     for title in plan["titles"]:
-        try: jobs.extend(adzuna_jobs_search.invoke({"role":title,"location":plan["location"],"country":plan["country"],"page":1}))
+        try:
+            jobs.extend(adzuna_jobs_search.invoke({"role":title,"location":plan["location"],"country":plan["country"],"page":1}))
+            successful_queries.append({"role":title,"location":plan["location"],"country_code":plan["country"],"page":1,"max_days_old":30,"results_per_page":50})
         except Exception as exc:
             if isinstance(exc,MissingAdzunaCredentials):
                 detail="Adzuna credentials are missing from the running process. Check the project-root .env and restart Streamlit."
@@ -94,7 +96,8 @@ def fetch_jobs(state):
         if key not in seen: seen.add(key); unique.append(job)
     note=state.get("run_notes",[])+[f"Fetched {len(unique)} unique postings from Adzuna."]
     if errors: note.append("API issue: "+"; ".join(errors))
-    return {"jobs":unique,"run_notes":note,"error":"; ".join(errors) if errors else "","api_status":api_status,"data_source":"Adzuna"}
+    all_queries=state.get("api_queries",[])+successful_queries
+    return {"jobs":unique,"run_notes":note,"error":"; ".join(errors) if errors else "","api_status":api_status,"api_query_count":len(all_queries),"api_queries":all_queries,"data_source":"Adzuna"}
 
 def route_enough(state):
     return "analyze" if len(state.get("jobs",[]))>=state.get("target_count",30) or state.get("retry_count",0)>=2 else "broaden"

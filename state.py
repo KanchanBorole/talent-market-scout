@@ -20,4 +20,6 @@ class ScoutState(TypedDict, total=False):
     markdown: str
     error: str
     api_status: int | None
+    api_query_count: int
+    api_queries: list[dict[str, str | int]]
     data_source: str
