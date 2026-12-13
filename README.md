@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Talent Market Scout
 
 A human-in-the-loop hiring market research agent. It turns a role and location into an evidence-backed brief using public job postings from Adzuna.
@@ -82,10 +81,3 @@ See [docs/deployment_guide.md](docs/deployment_guide.md). Streamlit Community Cl
 ## Limitations
 
 Adzuna results depend on its coverage, query behavior and rate limits. Skill detection uses transparent keyword matching. Salary periods rely on the source API's salary fields and are reported only for comparable values in a common currency; unreported or unknown values are excluded. Hiring outlook is a simple directional heuristic, especially weak for small samples. The app does not purchase services or publish/deploy on your behalf.
-
-## Assessment materials
-
-See `docs/requirement_checklist.md`, `docs/technical_writeup.md` and `docs/demo_script.md`. Do not add the confidential assessment PDF to GitHub.
-=======
-# talent-market-scout
->>>>>>> caa24d8297c2bb53e83911b86556217ae8603af2
