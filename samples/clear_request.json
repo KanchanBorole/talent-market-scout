@@ -1,0 +1,148 @@
+{
+  "provenance": "TEST FIXTURE ONLY \u2014 synthetic postings, not live Adzuna results",
+  "thread_id": "sample-clear-2026-12-12",
+  "resumed_thread_id": null,
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore, India"
+  },
+  "questions": [],
+  "answers": {},
+  "search_plan": {
+    "titles": [
+      "Data Analyst",
+      "Business Data Analyst",
+      "Reporting Analyst",
+      "BI Analyst"
+    ],
+    "location": "Bangalore, India",
+    "country": "in",
+    "date_range_days": 30,
+    "target_postings": 1,
+    "max_broadening_retries": 2
+  },
+  "jobs": [
+    {
+      "id": "fixture-1",
+      "title": "Data Analyst",
+      "company": "Fixture Analytics Co",
+      "location": "Bangalore, India",
+      "description": "SQL Python Tableau PostgreSQL Excel Power BI",
+      "url": "https://example.invalid/jobs/fixture-1",
+      "created": "2026-12-01T10:00:00Z",
+      "salary_min": 800000,
+      "salary_max": 1200000,
+      "salary_period": "year",
+      "currency": "INR"
+    },
+    {
+      "id": "fixture-2",
+      "title": "Business Data Analyst",
+      "company": "Fixture Market Labs",
+      "location": "Bangalore, India",
+      "description": "SQL Python Power BI communication",
+      "url": "https://example.invalid/jobs/fixture-2",
+      "created": "2026-12-04T10:00:00Z",
+      "salary_min": 900000,
+      "salary_max": 1300000,
+      "salary_period": "annual",
+      "currency": "INR"
+    }
+  ],
+  "brief": {
+    "summary": "Found 2 deduplicated postings for Data Analyst in Bangalore, India. 2 were posted in the last 30 days.",
+    "relevant_postings": 2,
+    "recent_postings": 2,
+    "top_employers": [
+      {
+        "name": "Fixture Analytics Co",
+        "count": 1
+      },
+      {
+        "name": "Fixture Market Labs",
+        "count": 1
+      }
+    ],
+    "salary": {
+      "currency": "INR",
+      "period": "annual",
+      "low": 1000000.0,
+      "high": 1100000.0,
+      "median": 1050000.0,
+      "middle_50_low": 1000000.0,
+      "middle_50_high": 1000000.0
+    },
+    "salary_disclosure_pct": 100.0,
+    "top_skills": [
+      {
+        "name": "SQL",
+        "count": 2
+      },
+      {
+        "name": "Power BI",
+        "count": 2
+      },
+      {
+        "name": "Python",
+        "count": 2
+      },
+      {
+        "name": "Excel",
+        "count": 1
+      },
+      {
+        "name": "Tableau",
+        "count": 1
+      },
+      {
+        "name": "PostgreSQL",
+        "count": 1
+      },
+      {
+        "name": "Communication",
+        "count": 1
+      }
+    ],
+    "insights": [
+      {
+        "finding": "2 relevant postings collected; sample size is small.",
+        "confidence": "Low",
+        "supporting_postings": 2
+      },
+      {
+        "finding": "100.0% of postings disclose salary.",
+        "confidence": "Low",
+        "supporting_postings": 2
+      },
+      {
+        "finding": "2 postings show a date within the last 30 days.",
+        "confidence": "Low",
+        "supporting_postings": 2
+      }
+    ],
+    "recommended_job_title": "Data Analyst",
+    "recommended_salary_band": {
+      "currency": "INR",
+      "period": "annual",
+      "low": 1000000.0,
+      "high": 1100000.0,
+      "median": 1050000.0,
+      "middle_50_low": 1000000.0,
+      "middle_50_high": 1000000.0
+    },
+    "hiring_outlook": "Hard to fill",
+    "outlook_reason": "Very few relevant postings were found; this is a thin signal, not proof of scarce talent.",
+    "questions": [],
+    "answers": {},
+    "assumptions": [
+      "Salary periods were normalized to annual values; only INR figures are included in salary statistics."
+    ],
+    "run_notes": [
+      "Search planned for the last 30 days; Adzuna results are sorted newest first.",
+      "Fetched 2 unique postings from Adzuna.",
+      "Synthetic fixture output; do not present as live market evidence."
+    ],
+    "data_source": "TEST FIXTURE ONLY \u2014 synthetic postings; not live Adzuna data"
+  },
+  "markdown": "# Talent Market Scout \u2014 Market Brief\n\nFound 2 deduplicated postings for Data Analyst in Bangalore, India. 2 were posted in the last 30 days.\n\n**Postings:** 2 | **Recent (30 days):** 2 | **Salary disclosure:** 100.0%\n\n## Hiring outlook: Hard to fill\nVery few relevant postings were found; this is a thin signal, not proof of scarce talent.\n\n## Salary\nINR 1,050,000 median; middle 50% 1,000,000\u20131,000,000 (annual)\n\n## Top employers\n- Fixture Analytics Co: 1\n- Fixture Market Labs: 1\n\n## Most requested skills\n- SQL: 2 postings\n- Power BI: 2 postings\n- Python: 2 postings\n- Excel: 1 postings\n- Tableau: 1 postings\n- PostgreSQL: 1 postings\n- Communication: 1 postings\n\n## Insights\n- **Low** (2 postings): 2 relevant postings collected; sample size is small.\n- **Low** (2 postings): 100.0% of postings disclose salary.\n- **Low** (2 postings): 2 postings show a date within the last 30 days.\n\n## Recommendation\n- Job title: Data Analyst\n- Skills to lead with: SQL, Power BI, Python, Excel, Tableau\n\n## Run notes\n- Source: TEST FIXTURE ONLY \u2014 synthetic postings; not live Adzuna data\n- Assumption: Salary periods were normalized to annual values; only INR figures are included in salary statistics.\n- Note: Search planned for the last 30 days; Adzuna results are sorted newest first.\n- Note: Fetched 2 unique postings from Adzuna.\n- Note: Synthetic fixture output; do not present as live market evidence.\n"
+}

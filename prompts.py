@@ -1,0 +1,3 @@
+"""Small prompts: calculations stay deterministic and tied to postings."""
+CLARIFY_PROMPT = """Decide whether this hiring request can be searched meaningfully. Role: {role}; location: {location}. Seniority: {seniority}; mode: {work_mode}. If role is generic (for example Engineer) or place broad/ambiguous (for example Texas), return 1-3 concise targeted questions. Otherwise return an empty list. Output JSON array only."""
+TITLE_PROMPT = """Suggest up to four commonly used job-title variants for role '{role}' in '{location}'. Keep the titles faithful to the role; return a JSON array of strings only."""
