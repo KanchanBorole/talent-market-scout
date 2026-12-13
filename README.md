@@ -76,7 +76,7 @@ Tests mock the API with clearly labelled fixtures and exercise analysis, dedupe,
 
 ## Deployment
 
-See [docs/deployment_guide.md](docs/deployment_guide.md). Streamlit Community Cloud uses `app.py` and `requirements.txt`; add API keys in app Secrets as TOML. Do not deploy publicly without reviewing the repository and approving publication.
+See https://talent-market-scout-ai.streamlit.app/. 
 
 ## Limitations
 
