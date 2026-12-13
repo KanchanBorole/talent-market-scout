@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Talent Market Scout
 
 A human-in-the-loop hiring market research agent. It turns a role and location into an evidence-backed brief using public job postings from Adzuna.
@@ -85,3 +86,6 @@ Adzuna results depend on its coverage, query behavior and rate limits. Skill det
 ## Assessment materials
 
 See `docs/requirement_checklist.md`, `docs/technical_writeup.md` and `docs/demo_script.md`. Do not add the confidential assessment PDF to GitHub.
+=======
+# talent-market-scout
+>>>>>>> caa24d8297c2bb53e83911b86556217ae8603af2
